@@ -19,7 +19,7 @@ fn get_item_counts(contents: &str) -> Result<HashMap<u64, u64>, String> {
         let id = line.parse::<u64>().map_err(|err| err.to_string())?;
         map.entry(id)
             .and_modify(|count: &mut u64| *count += 1)
-            .or_default();
+            .or_insert(1);
     }
 
     Ok(map)
