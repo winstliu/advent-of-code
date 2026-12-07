@@ -7,16 +7,16 @@
         {
             "type": "cppvsdbg",
             "request": "launch",
-            "name": "2025",
-            "program": "${workspaceFolder}/2025/target/debug/advent_of_code_2025.exe",
+            "name": "2026",
+            "program": "${workspaceFolder}/2025/target/debug/advent_of_code_2026.exe",
             "args": [
                 "--day",
                 "${input:day}",
                 "--part",
                 "${input:part}"
             ],
-            "cwd": "${workspaceFolder}/2025",
-            "preLaunchTask": "rust: cargo build 2025"
+            "cwd": "${workspaceFolder}/2026",
+            "preLaunchTask": "rust: cargo build 2026"
         }
     ],
     "inputs": [
